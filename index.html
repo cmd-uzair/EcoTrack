@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoTrack — Project Workflow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">E</span><span>ecotrack</span></a>
+    <div class="side-label">WORKSPACE</div>
+    <a class="nav-item active" href="#overview"><span>◈</span> Overview</a>
+    <a class="nav-item" href="#workflow"><span>☷</span> Development plan</a>
+    <a class="nav-item" href="#journey"><span>⌁</span> User journey</a>
+    <a class="nav-item" href="#stack"><span>▦</span> Tech stack</a>
+    <div class="sidebar-bottom">
+      <div class="mini-card"><div class="mini-icon">✦</div><strong>Small steps, real impact</strong><p>Build a useful tracker that turns everyday choices into measurable insights.</p></div>
+      <div class="profile"><div class="avatar">U</div><div><strong>My workspace</strong><small>Personal project</small></div></div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div class="breadcrumb">Projects <span>/</span> <strong>EcoTrack</strong></div>
+      <div class="top-actions"><span class="status-dot"></span><span>Project blueprint</span><button class="print-btn" onclick="window.print()">Export / Print</button></div>
+    </header>
+
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FULL-STACK PROJECT BLUEPRINT</div>
+        <h1>Understand your<br><em>planet impact.</em></h1>
+        <p class="hero-desc">EcoTrack is a personal sustainability dashboard that helps people estimate their carbon footprint, track everyday habits, and discover practical ways to reduce their environmental impact.</p>
+        <div class="hero-tags"><span>Climate Tech</span><span>Analytics</span><span>Full-stack</span></div>
+        <a class="primary-link" href="#workflow">Explore development plan <span>↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-top"><span>PERSONAL IMPACT SNAPSHOT</span><span class="period">This month⌄</span></div>
+        <div class="balance-label">Estimated carbon footprint</div>
+        <div class="balance">186.4 <small>kg CO₂e</small><span class="trend">↘ 12%</span></div>
+        <div class="chart">
+          <div class="chart-bars"><i style="height:78%"></i><i style="height:64%"></i><i style="height:82%"></i><i style="height:55%"></i><i style="height:69%"></i><i style="height:48%"></i><i style="height:61%"></i><i style="height:42%"></i><i style="height:53%"></i><i style="height:36%"></i><i style="height:44%"></i><i style="height:29%"></i></div>
+          <div class="chart-months"><span>JAN</span><span>APR</span><span>JUL</span><span>OCT</span><span>DEC</span></div>
+        </div>
+        <div class="visual-bottom"><div><small>Transport</small><strong>82.1 kg</strong></div><div><small>Energy</small><strong>64.3 kg</strong></div><div class="budget-pill">Improving trend</div></div>
+      </div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card"><span class="stat-icon purple">◎</span><div><small>PROJECT TYPE</small><strong>Full-stack web app</strong></div></article>
+      <article class="stat-card"><span class="stat-icon green">♧</span><div><small>CORE FOCUS</small><strong>Sustainability tracking</strong></div></article>
+      <article class="stat-card"><span class="stat-icon orange">◷</span><div><small>BUILD APPROACH</small><strong>MVP → improvements</strong></div></article>
+      <article class="stat-card"><span class="stat-icon blue">⌁</span><div><small>PORTFOLIO VALUE</small><strong>Data + APIs + charts</strong></div></article>
+    </section>
+
+    <section class="section-block" id="workflow">
+      <div class="section-heading"><div><div class="eyebrow">YOUR BUILD ROADMAP</div><h2>Development workflow</h2><p>Complete each phase in order. Tick off tasks as you finish them.</p></div><div class="progress-summary"><strong id="progress-number">0%</strong><span>overall progress</span></div></div>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+      <div class="workflow-layout">
+        <div class="phase-list">
+          <article class="phase-card open"><button class="phase-head"><span class="phase-number">01</span><span class="phase-title-wrap"><strong>Plan the product</strong><small>Define the audience, purpose and MVP</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Define target users and the sustainability problem</label>
+            <label><input type="checkbox"> Decide which activities to track in the first version</label>
+            <label><input type="checkbox"> Define how footprint estimates will be calculated</label>
+            <label><input type="checkbox"> Sketch the dashboard and main user journey</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">02</span><span class="phase-title-wrap"><strong>Set up development</strong><small>Prepare tools and project structure</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Install Node.js LTS, Python and VS Code</label>
+            <label><input type="checkbox"> Create React app using Vite</label>
+            <label><input type="checkbox"> Set up Flask and a Python virtual environment</label>
+            <label><input type="checkbox"> Initialize Git and create a GitHub repository</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">03</span><span class="phase-title-wrap"><strong>Design the interface</strong><small>Create a clean, accessible dashboard</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Choose colors, typography and reusable components</label>
+            <label><input type="checkbox"> Design the footprint summary and trend cards</label>
+            <label><input type="checkbox"> Design activity entry and history screens</label>
+            <label><input type="checkbox"> Plan responsive desktop and mobile layouts</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">04</span><span class="phase-title-wrap"><strong>Build the frontend</strong><small>Implement the main screens and interactions</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Build shared navigation and page layout</label>
+            <label><input type="checkbox"> Create dashboard cards and footprint chart</label>
+            <label><input type="checkbox"> Build forms for transport, energy and food activities</label>
+            <label><input type="checkbox"> Add activity history, edit and delete controls</label>
+            <label><input type="checkbox"> Make layouts responsive and accessible</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">05</span><span class="phase-title-wrap"><strong>Create backend and database</strong><small>Store activity records and user settings</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Set up Flask REST API and CORS</label>
+            <label><input type="checkbox"> Connect SQLite using SQLAlchemy</label>
+            <label><input type="checkbox"> Create user and activity data models</label>
+            <label><input type="checkbox"> Store activity category, amount, date and unit</label>
+            <label><input type="checkbox"> Add validation and clear API error responses</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">06</span><span class="phase-title-wrap"><strong>Build the calculation engine</strong><small>Turn activity data into estimates</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Research credible emission-factor data sources</label>
+            <label><input type="checkbox"> Store factors with units, source and last-updated date</label>
+            <label><input type="checkbox"> Calculate estimates from activity amount × factor</label>
+            <label><input type="checkbox"> Convert results to a consistent CO₂e unit</label>
+            <label><input type="checkbox"> Display estimates with clear methodology notes</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">07</span><span class="phase-title-wrap"><strong>Add insights and goals</strong><small>Help users understand and improve habits</small></span><span class="phase-count">0/5</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Show category-wise footprint breakdown</label>
+            <label><input type="checkbox"> Add weekly and monthly trend comparisons</label>
+            <label><input type="checkbox"> Let users set a personal reduction goal</label>
+            <label><input type="checkbox"> Suggest practical actions based on activity data</label>
+            <label><input type="checkbox"> Add downloadable summary or CSV export</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">08</span><span class="phase-title-wrap"><strong>Test and polish</strong><small>Check calculations, usability and reliability</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Test calculation formulas and unit conversions</label>
+            <label><input type="checkbox"> Test forms, invalid inputs and empty states</label>
+            <label><input type="checkbox"> Check mobile layout and accessibility</label>
+            <label><input type="checkbox"> Document estimate limitations and fix bugs</label>
+          </div></article>
+          <article class="phase-card"><button class="phase-head"><span class="phase-number">09</span><span class="phase-title-wrap"><strong>Deploy and publish</strong><small>Prepare a portfolio-ready release</small></span><span class="phase-count">0/4</span><span class="chevron">⌄</span></button><div class="phase-body">
+            <label><input type="checkbox"> Configure production environment variables</label>
+            <label><input type="checkbox"> Deploy frontend and backend</label>
+            <label><input type="checkbox"> Write README with setup and calculation method</label>
+            <label><input type="checkbox"> Add screenshots and publish on GitHub</label>
+          </div></article>
+        </div>
+        <aside class="workflow-aside">
+          <div class="aside-card"><div class="aside-icon">✦</div><h3>Be transparent with estimates</h3><p>Carbon-footprint calculations are estimates. Show the factor, unit, source and date so users understand how each result was produced.</p></div>
+          <div class="aside-card checklist-card"><h3>Core MVP checklist</h3><ul><li><span>✓</span> Log everyday activities</li><li><span>✓</span> Estimate CO₂e impact</li><li><span>✓</span> View category breakdown</li><li><span>✓</span> Track monthly trends</li><li><span>✓</span> Set a reduction goal</li></ul></div>
+          <button class="reset-btn" id="reset-progress">↺ Reset checklist</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block two-column" id="journey">
+      <div class="content-panel"><div class="eyebrow">PRODUCT EXPERIENCE</div><h2>Typical user journey</h2><p class="section-intro">A simple path from recording an activity to making more informed everyday choices.</p>
+        <div class="journey-list">
+          <div class="journey-step"><span>01</span><div><strong>Create an account</strong><small>Sign up and set basic preferences.</small></div></div>
+          <div class="journey-step"><span>02</span><div><strong>Log an activity</strong><small>Record a commute, energy use or food choice.</small></div></div>
+          <div class="journey-step"><span>03</span><div><strong>View the estimate</strong><small>See the estimated CO₂e impact and calculation details.</small></div></div>
+          <div class="journey-step"><span>04</span><div><strong>Explore your dashboard</strong><small>Compare categories and review trends over time.</small></div></div>
+          <div class="journey-step"><span>05</span><div><strong>Set a goal</strong><small>Choose a realistic reduction target and track progress.</small></div></div>
+        </div>
+      </div>
+      <div class="content-panel feature-panel"><div class="eyebrow">FEATURE SET</div><h2>What you will build</h2>
+        <div class="feature-grid">
+          <div class="feature"><span>◫</span><strong>Dashboard</strong><small>Footprint overview and trends</small></div>
+          <div class="feature"><span>↕</span><strong>Activity log</strong><small>Record everyday choices</small></div>
+          <div class="feature"><span>◎</span><strong>Calculator</strong><small>CO₂e estimate engine</small></div>
+          <div class="feature"><span>▤</span><strong>Insights</strong><small>Category and time comparisons</small></div>
+          <div class="feature"><span>♙</span><strong>Accounts</strong><small>Sign-in and user settings</small></div>
+          <div class="feature"><span>♧</span><strong>Goals</strong><small>Personal reduction targets</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="stack">
+      <div class="section-heading"><div><div class="eyebrow">RECOMMENDED TOOLS</div><h2>Technology stack</h2><p>Practical tools to demonstrate frontend, backend, data handling and visualization skills.</p></div></div>
+      <div class="stack-grid">
+        <div class="stack-card"><div class="stack-logo react">⚛</div><div><strong>React + Vite</strong><small>Frontend and development setup</small></div><span>FRONTEND</span></div>
+        <div class="stack-card"><div class="stack-logo css">✳</div><div><strong>CSS</strong><small>Responsive interface styling</small></div><span>STYLING</span></div>
+        <div class="stack-card"><div class="stack-logo python">Py</div><div><strong>Python + Flask</strong><small>Backend REST API</small></div><span>BACKEND</span></div>
+        <div class="stack-card"><div class="stack-logo db">▤</div><div><strong>SQLite + SQLAlchemy</strong><small>Activity and factor data</small></div><span>DATABASE</span></div>
+        <div class="stack-card"><div class="stack-logo chart">▥</div><div><strong>Chart.js</strong><small>Footprint and trend charts</small></div><span>CHARTS</span></div>
+        <div class="stack-card"><div class="stack-logo git">⌘</div><div><strong>Git + GitHub</strong><small>Version control and portfolio</small></div><span>TOOLS</span></div>
+      </div>
+      <div class="note"><span>ⓘ</span><p><strong>Important:</strong> EcoTrack should present results as educational estimates, not exact measurements. Use credible, documented emission factors and clearly explain regional differences and uncertainty.</p></div>
+    </section>
+    <footer><a class="brand footer-brand" href="#"><span class="brand-mark">E</span><span>ecotrack</span></a><span>Project blueprint · Build thoughtfully. Measure transparently.</span><span>© 2026</span></footer>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
